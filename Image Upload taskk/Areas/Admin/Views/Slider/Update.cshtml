@@ -1,0 +1,20 @@
+﻿@model Sliders
+<div>
+    <h1 class="text-primary">Update Sliders</h1>
+    <form asp-controller="Slider" asp-action="Update" method="post">
+        <div class="mb-3">
+            <label for="title" class="form-label">Title</label>
+            <input asp-for="@Model.Title" type="text" class="form-control" id="title" placeholder="Add title...">
+        </div>
+        <div class="mb-3">
+            <label for="description" class="form-label">Description</label>
+            <input asp-for="@Model.Description" type="text" class="form-control" id="description" placeholder="Add description...">
+        </div>
+        <div class="mb-3">
+            <label for="imageurl" class="form-label">Image</label>
+            <input asp-for="@Model.ImageUrl" type="text" class="form-control" id="imageurl">
+        </div>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+    </form>
+</div>

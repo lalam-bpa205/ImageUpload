@@ -1,0 +1,8 @@
+wwwroot\admin\css\styles.css
+wwwroot\admin\demo\chart-area-demo.js
+wwwroot\admin\demo\chart-bar-demo.js
+wwwroot\admin\demo\chart-pie-demo.js
+wwwroot\admin\demo\datatables-demo.js
+wwwroot\admin\img\error-404-monochrome.svg
+wwwroot\admin\js\datatables-simple-demo.js
+wwwroot\admin\js\scripts.js
